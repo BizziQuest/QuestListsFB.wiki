@@ -1,6 +1,6 @@
 * [[Home]]
 * Scenarios:
   * [[Scenario: Managing A Game]]
-  * [[Scenario: Going Shopping]]
+  * [[Scenario: Recipe Manager]]
   * [[Scenario: Agile Project Management]]
   * [[Scenario: Third-Party Integration]]
