@@ -29,13 +29,26 @@ Key:
   * :sparkles: Next Release (2.0)
 
 # Goals and Scopes
+* Users should be able to login and create a recipe
+  * users should be able to choose a recipe view for editing recipes, via a selection box from the list view
+  * the list should be structured such that the list items are ingredients, and the description is the method of preparation and other info
+* Users should be able to select a new view tailored for shopping, where they can check off these items
+* Users should be able to choose a view tailored for making the recipe, in a wizard-like fashion
+  * the first page is the ingredients list, with states for whether the item has been prepared (ex: "3 eggs" item is in a "prepared" state)
+  * each subsequent page is a step in the preparation method.
+    * there needs to be special handling of MOP data to accomplish this
 
 # Deliverables
+* the source code.
+* the Scenario Requirements Specification (SRS) (this document)
 
 # Risk Management
 ## Risks Identified
 ## Risk Mitigation
 
 # Timeline Estimates
+* 3 weeks for each view: recipe edit, shopping list, kitchen wizard
+* 3 weeks for the ancillary items: selecting views, reading and writing the MOP data
 
 # Technical Process
+We will be implementing this scenario using the Vue.js toolkit, with ancillary HTML, Javascript, and CSS. Tests will be created for each feature, but we will ost likely not be using TDD methodologies.
