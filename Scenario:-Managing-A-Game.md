@@ -15,18 +15,17 @@ There are many wikis for games out there, but none have the ability to store gam
 ## Users
 
 ## Existing Tools
-There are many existing tools that solve this type of problem. There are simple list managers that work well enough: [Google Keep Notes](https://keep.google.com), [Todoist](https://todoist.com), [Evernote](https://evernote.com), and a slew of others. There are also many applications specific to this task: [BigOven](https://bigoven.com)BigOven, [AvocadoList](https://avocadolist.com), [Our Groceries](https://www.ourgroceries.com), [Bring!](https://getbring.com), [Listonic](https://listonic.com), [Out of Milk](https://www.outofmilk.com/), and many more.
 
 ## Functionality (Featureset)
 The core features of this project are as follows:
 * :white_check_mark: Creation of Lists
-* :hammer: Creation of Child Lists (sub lists)
+* :white_check_mark: Creation of Child Lists (sub lists)
 * :hammer: Ability to hide and disable list items
 * :hammer: Ability to re-enable list items that were previously hidden
-* :sparkles: Ability to create recipe lists (special view for lists)
+* :hammer: Ability to create list items with descriptions
+* :hammer:/:sparkles: Ability to add a wiki-like list of all lists, with page text
 * :sparkles: Ability to share list items across lists
-* :sparkles: Ability to step through list items, in a wizard-like fashion (for preparing food)
-
+* :sparkles: Ability to add dependencies via attributes on lists and list items (create a basic language for dependencies, including cycle detection and resolution)
 Key:
   * :white_check_mark: completed
   * :hammer: Current Release (1.0)
