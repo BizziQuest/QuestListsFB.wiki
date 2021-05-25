@@ -13,8 +13,10 @@ In this scenario, we want to create a compendium of actions, items, quests, secr
 There are many wikis for games out there, but none have the ability to store game progress per user. QuestLists offers the wiki experience with games and game progress.
 
 ## Users
+This scenario addresses the needs of Gamers, Fitness Enthusiasts, those interested in self-help, and anyone else who has gamified anything in life.
 
 ## Existing Tools
+There are many list managers available, both free and paid, but none have wiki-like functionality. There are also many wiki applications, but none have the ability to store lists and progress per user.
 
 ## Functionality (Featureset)
 The core features of this project are as follows:
@@ -26,20 +28,25 @@ The core features of this project are as follows:
 * :hammer:/:sparkles: Ability to add a wiki-like list of all lists, with page text
 * :sparkles: Ability to share list items across lists
 * :sparkles: Ability to add dependencies via attributes on lists and list items (create a basic language for dependencies, including cycle detection and resolution)
+* :sparkles: Ability to view a dependency tree and add/edit items in this view. This is basically just another view for lists.
+* :sparkles: abililty to switch between views on a list, and have a default view for lists.
+* :sparkles: ability to store changes (edits) of lists, so users can see who and what has changed.
+* :sparkles: Ability to render markdown in views
+* :sparkles: Ability to show status ("at-a-glance") progress of sub-lists. 
+* :sparkles: Ability to add goal markers to sublists, and view those goal markers on a single page, with progress. ("badges" or "trophies")
+* :sparkles: Ability to add tags to lists and list items, and add goal markers based on those tags.
+
 Key:
+
   * :white_check_mark: completed
-  * :hammer: Current Release (1.0)
-  * :sparkles: Next Release (2.0)
+  * :hammer: "" (1.0)
+  * :sparkles: "Game" Milestone
 
 # Goals and Scopes
-* Users should be able to login and create a recipe
-  * users should be able to choose a recipe view for editing recipes, via a selection box from the list view
-  * the list should be structured such that the list items are ingredients, and the description is the method of preparation and other info
-* Users should be able to select a new view tailored for shopping, where they can check off these items
-* Users should be able to choose a view tailored for making the recipe, in a wizard-like fashion
-  * the first page is the ingredients list, with states for whether the item has been prepared (ex: "3 eggs" item is in a "prepared" state)
-  * each subsequent page is a step in the preparation method.
-    * there needs to be special handling of MOP data to accomplish this
+* Users should be able to login and create a new Game list
+  * users should see a wizard-like interface for creating a new list
+* Users should be able to create lengthy descriptions in a wiki-like fashion.
+* Users should be able to view a changelog of edits to a list description.
 
 # Deliverables
 * the source code.
@@ -50,8 +57,9 @@ Key:
 ## Risk Mitigation
 
 # Timeline Estimates
-* 3 weeks for each view: recipe edit, shopping list, kitchen wizard
-* 3 weeks for the ancillary items: selecting views, reading and writing the MOP data
+* 3 weeks for each view: dependency graph, wiki view
+* 6 weeks for cloud function which creates changelog.
+* 6 months for the dependency language
 
 # Technical Process
-We will be implementing this scenario using the Vue.js toolkit, with ancillary HTML, Javascript, and CSS. Tests will be created for each feature, but we will ost likely not be using TDD methodologies.
+We will be implementing this scenario using the Vue.js toolkit, with ancillary HTML, Javascript, and CSS. Tests will be created for each feature, but we will most likely not be using TDD methodologies.
